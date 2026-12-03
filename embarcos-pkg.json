@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "url": "https://github.com/bareboat-necessities/pc-navtex",
+  "release_tag": "v1.0.1",
+  "name": "PC NAVTEX",
+  "description": "A Qt desktop application for reading and storing messages from the NASA PC NAVTEX USB receiver."
+}

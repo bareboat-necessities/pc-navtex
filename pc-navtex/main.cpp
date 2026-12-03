@@ -59,7 +59,9 @@ QList<PCNMessage*>   lstNewMessages;
 
 QTranslator translator;
 
-  translator.load(QString("pc-navtex_") + Options.Locale);
+  const QString translation = QString("pc-navtex_") + Options.Locale;
+  if (!translator.load(translation))
+    translator.load(translation, QStringLiteral("/usr/share/pc-navtex/translations"));
   app.installTranslator(&translator);
 
   if (!Database.init(Options.DatabaseName())) {

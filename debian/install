@@ -1,2 +1,4 @@
-pc-navtex/pc-navtex usr/bin
-debian/pc-navtex.desktop usr/share/applications
+pc-navtex/pc-navtex usr/bin/
+pc-navtex/pc-navtex_en.qm usr/share/pc-navtex/translations/
+pc-navtex/resources/icon32x32/pc-navtex.png usr/share/icons/hicolor/32x32/apps/
+debian/pc-navtex.desktop usr/share/applications/
