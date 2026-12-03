@@ -1,3 +1,10 @@
+pc-navtex (1.0.1) unstable; urgency=medium
+
+  * Build and publish Bookworm and Trixie packages and source companions.
+  * Install the Qt SQLite driver dependency, translation and launcher icon.
+
+ -- mgrouch <mgrouch@users.github.com>  Thu, 03 Dec 2026 12:49:00 -0500
+
 pc-navtex (1.0.0.1) stable; urgency=medium
 
   * Debian

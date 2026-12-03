@@ -2,21 +2,20 @@ Source: pc-navtex
 Section: misc
 Priority: optional
 Maintainer: juerec <juerec@users.github.com>
-Build-Depends: debhelper (>=10~),
+Build-Depends: debhelper-compat (= 13),
+ libqt5serialport5-dev,
+ qt5-qmake,
  qtbase5-dev,
  qtchooser,
- qt5-qmake,
  qttools5-dev-tools,
- libqt5serialport5-dev,
  zlib1g-dev
-Standards-Version: 3.9.6
-Homepage: https://github.com/juerec/pc-navtex
+Rules-Requires-Root: no
+Standards-Version: 4.6.2
+Homepage: https://github.com/bareboat-necessities/pc-navtex
 
 Package: pc-navtex
 Architecture: any
-Depends: ${shlibs:Depends}, ${misc:Depends},
- zlib1g,
- libqt5sql5,
- libqt5widgets5,
- libqt5serialport5
-Description: GUI for showing messages from NASA PC NAVTEX USB
+Depends: ${shlibs:Depends}, ${misc:Depends}, libqt5sql5-sqlite
+Description: Qt application for the NASA PC NAVTEX USB receiver
+ PC NAVTEX downloads, displays and stores messages from the NASA
+ PC NAVTEX USB receiver.

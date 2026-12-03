@@ -1,13 +1,9 @@
 #!/usr/bin/make -f
 
+export QT_SELECT = 5
+
 %:
-	dh $@
+	dh $@ --buildsystem=qmake --sourcedirectory=pc-navtex
 
-clean:
-	true
-
-build:
-	cd pc-navtex; QT_SELECT=5 qmake; make; cd ..
-
+# This qmake project has no install target. dh_install stages its outputs.
 override_dh_auto_install:
-	true
